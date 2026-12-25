@@ -320,7 +320,7 @@ footer .disc{font-size:.82rem;color:var(--faint);margin-top:16px;max-width:60ch}
       <div class="cards" style="margin-top:28px" role="img" aria-label="We accept Visa, Mastercard, American Express and Discover"><i class="fa-brands fa-cc-visa"></i><i class="fa-brands fa-cc-mastercard"></i><i class="fa-brands fa-cc-amex"></i><i class="fa-brands fa-cc-discover"></i></div>
       <div class="creds">
         <div><i>✦</i>(516) 206-7722 · Northport, NY</div>
-        <div><i>✦</i>Master of Acupuncture</div>
+        <div><i>✦</i>DAc · Dr. of Acupuncture</div>
         <div><i>✦</i>LMT · Licensed Massage Therapist</div>
         <div><i>✦</i>Mobile · I come to you</div>
       </div>
@@ -370,14 +370,14 @@ footer .disc{font-size:.82rem;color:var(--faint);margin-top:16px;max-width:60ch}
     <div role="tabpanel" id="p-mass" aria-labelledby="t-mass" class="panel">
       <div class="card">
         <div class="price-dial">
-          <div><div class="mins" id="mLen">90 minute session</div><div class="price" id="mPrice"><sup>$</sup>180</div></div>
+          <div><div class="mins" id="mLen">90 minute session</div><div class="price call" id="mPrice">$170–$220</div></div>
           <svg width="96" height="96" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="42" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="8"/><circle id="mRing" cx="50" cy="50" r="42" fill="none" stroke="url(#gg)" stroke-width="8" stroke-linecap="round" stroke-dasharray="264" stroke-dashoffset="66" transform="rotate(-90 50 50)" style="transition:stroke-dashoffset .8s cubic-bezier(.2,.8,.2,1)"/><defs><linearGradient id="gg"><stop offset="0" stop-color="#8fd0b4"/><stop offset="1" stop-color="#f6d99a"/></linearGradient></defs></svg>
         </div>
         <div class="seg" role="group" aria-label="Session length">
-          <button data-m="60" data-p="140" aria-pressed="false">60<small>min</small></button>
-          <button data-m="75" data-p="160" aria-pressed="false">75<small>min</small></button>
-          <button data-m="90" data-p="180" aria-pressed="true">90<small>min</small></button>
-          <button data-m="120" data-p="" aria-pressed="false">2 hr<small>min 120</small></button>
+          <button data-m="60" data-p="$115–$170" aria-pressed="false">60<small>min</small></button>
+          <button data-m="75" data-p="$150–$190" aria-pressed="false">75<small>min</small></button>
+          <button data-m="90" data-p="$170–$220" aria-pressed="true">90<small>min</small></button>
+          <button data-m="120" data-p="$220–$280" aria-pressed="false">2 hr<small>min 120</small></button>
         </div>
         <div class="chips" role="group" aria-label="Massage focus">
           <button class="chip" data-s="medical" aria-pressed="true">Medical</button>
@@ -390,10 +390,10 @@ footer .disc{font-size:.82rem;color:var(--faint);margin-top:16px;max-width:60ch}
       <div class="card">
         <div class="eyebrow">Mobile massage menu · LMT</div>
         <div class="side-list" style="margin-top:22px">
-          <div class="row"><div><b>60 minutes</b><small>Focused session</small></div><span>$140</span></div>
-          <div class="row"><div><b>75 minutes</b><small>Room to address more areas</small></div><span>$160</span></div>
-          <div class="row"><div><b>90 minutes</b><small>Full-body, unhurried</small></div><span>$180</span></div>
-          <div class="row"><div><b>2 hours</b><small>The deepest reset</small></div><span>Call</span></div>
+          <div class="row"><div><b>60 minutes</b><small>Focused session</small></div><span>$115–$170</span></div>
+          <div class="row"><div><b>75 minutes</b><small>Room to address more areas</small></div><span>$150–$190</span></div>
+          <div class="row"><div><b>90 minutes</b><small>Full-body, unhurried</small></div><span>$170–$220</span></div>
+          <div class="row"><div><b>2 hours</b><small>The deepest reset</small></div><span>$220–$280</span></div>
         </div>
         <div class="travel"><b>+$20</b><span>Travel fee for mobile visits. One flat rate, any session length.</span></div>
         <p style="color:var(--muted);margin-top:18px;font-size:.92rem">Every massage can include Eastern modalities such as cupping, gua sha or moxibustion when they fit your goals.</p>
@@ -402,18 +402,29 @@ footer .disc{font-size:.82rem;color:var(--faint);margin-top:16px;max-width:60ch}
 
     <div role="tabpanel" id="p-acu" aria-labelledby="t-acu" class="acu" hidden>
       <div class="card"><div class="ribbon">Start here</div>
-        <div class="eyebrow">Initial visit · 90 min</div>
-        <div class="price" style="margin-top:14px"><sup>$</sup>180</div>
-        <h3>Your first acupuncture visit</h3>
-        <p style="color:var(--muted)">A full intake and TCM assessment, followed by your first treatment.</p>
+        <div class="eyebrow">House call · 60–90 min</div>
+        <div class="price call" style="margin-top:14px">$200–$300</div>
+        <h3>Standard house call</h3>
+        <p style="color:var(--muted)">Includes travel, setup, consultation and a 60 to 90 minute treatment.</p>
         <ul><li>Health history &amp; goals</li><li>Tongue and pulse assessment</li><li>Personalized TCM treatment plan</li><li>Herbal referrals when appropriate</li></ul>
       </div>
       <div class="card">
-        <div class="eyebrow">Follow-up visit · 60 min</div>
-        <div class="price" style="margin-top:14px"><sup>$</sup>120</div>
-        <h3>Continuing care</h3>
-        <p style="color:var(--muted)">Builds on your plan as your body responds.</p>
-        <ul><li>Acupuncture treatment</li><li>Electrical stimulation as needed</li><li>Fire cupping with moxibustion</li><li>Plan check-in &amp; adjustments</li></ul>
+        <div class="eyebrow">In-bed session</div>
+        <div class="price call" style="margin-top:14px">$165–$185</div>
+        <h3>In your own bed or recliner</h3>
+        <p style="color:var(--muted)">A lower rate when you're treated in your own bed or recliner, with no portable table needed.</p>
+      </div>
+      <div class="card">
+        <div class="eyebrow">Extended / East End travel</div>
+        <div class="price call" style="margin-top:14px">$300–$500</div>
+        <h3>Longer trips &amp; multi-modality</h3>
+        <p style="color:var(--muted)">For long-distance travel such as the Hamptons or North Fork, peak summer traffic, or sessions that add cupping or Tui Na massage.</p>
+      </div>
+      <div class="card">
+        <div class="eyebrow">Multi-person / group visit</div>
+        <div class="price call" style="margin-top:14px">$150–$175</div>
+        <h3>Per person, back to back</h3>
+        <p style="color:var(--muted)">A discounted per-person rate when two or more people at the same home book back-to-back sessions.</p>
       </div>
     </div>
 
@@ -541,7 +552,7 @@ footer .disc{font-size:.82rem;color:var(--faint);margin-top:16px;max-width:60ch}
     <div>
       <div class="eyebrow">Meet your practitioner</div>
       <h2 style="margin-top:18px">Hi, I'm Jackie.</h2>
-      <p class="lede" style="margin-top:20px">I'm a Master of Acupuncture and Licensed Massage Therapist, and I bring the sanctuary to you. My mission is simple: maximize your body's highest potential for healing through natural health modalities, with care that treats the whole person.</p>
+      <p class="lede" style="margin-top:20px">I'm a Dr. of Acupuncture (DAc) and Licensed Massage Therapist, and I bring the sanctuary to you. My mission is simple: maximize your body's highest potential for healing through natural health modalities, with care that treats the whole person.</p>
       <div class="mv">
         <details open>
           <summary>Mission</summary>
@@ -588,12 +599,14 @@ footer .disc{font-size:.82rem;color:var(--faint);margin-top:16px;max-width:60ch}
         <form id="bk" style="margin-top:26px" novalidate>
           <div class="field"><label for="bkSvc">Service</label>
             <select id="bkSvc">
-              <option value="Massage · 60 min · $140">Massage · 60 min · $140</option>
-              <option value="Massage · 75 min · $160">Massage · 75 min · $160</option>
-              <option value="Massage · 90 min · $180" selected>Massage · 90 min · $180</option>
-              <option value="Massage · 2 hours · call for pricing">Massage · 2 hours · call for pricing</option>
-              <option value="Acupuncture initial visit · 90 min · $180">Acupuncture initial visit · 90 min · $180</option>
-              <option value="Acupuncture follow-up · 60 min · $120">Acupuncture follow-up · 60 min · $120</option>
+              <option value="Massage · 60 min · $115–$170">Massage · 60 min · $115–$170</option>
+              <option value="Massage · 75 min · $150–$190">Massage · 75 min · $150–$190</option>
+              <option value="Massage · 90 min · $170–$220" selected>Massage · 90 min · $170–$220</option>
+              <option value="Massage · 2 hours · $220–$280">Massage · 2 hours · $220–$280</option>
+              <option value="Acupuncture house call · 60–90 min · $200–$300">Acupuncture house call · 60–90 min · $200–$300</option>
+              <option value="Acupuncture in-bed session · $165–$185">Acupuncture in-bed session · $165–$185</option>
+              <option value="Acupuncture extended / East End · $300–$500">Acupuncture extended / East End · $300–$500</option>
+              <option value="Acupuncture group visit · $150–$175 per person">Acupuncture group visit · $150–$175 per person</option>
               <option value="Community Day Friday · $40">Community Day Friday · $40</option>
               <option value="Partnership / group inquiry">Partnership / group inquiry</option>
             </select></div>
@@ -668,7 +681,7 @@ $$('[role=tab]').forEach(tb=>tb.onclick=()=>{$$('[role=tab]').forEach(x=>{x.setA
 
 /* Massage dial */
 const NOTES={medical:"Targeted work for pain, injury recovery and tight, overworked muscles, with focus on the areas that need it most.",relax:"Slow, flowing pressure to quiet the nervous system, lower stress and help you sleep deeper.",restore:"A balanced blend that rebuilds energy and eases accumulated tension, ideal as regular maintenance."};
-$$('.seg button').forEach(b=>b.onclick=()=>{$$('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));const m=+b.dataset.m,p=b.dataset.p;$('#mLen').textContent=(m===120?'2 hour':m+' minute')+' session';const el=$('#mPrice');if(p){el.classList.remove('call');tween(el,+p)}else{el.classList.add('call');el.textContent='Call for pricing'}$('#mRing').style.strokeDashoffset=264-264*(m/120)});
+$$('.seg button').forEach(b=>b.onclick=()=>{$$('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));const m=+b.dataset.m,p=b.dataset.p;$('#mLen').textContent=(m===120?'2 hour':m+' minute')+' session';const el=$('#mPrice');el.textContent=p;$('#mRing').style.strokeDashoffset=264-264*(m/120)});
 $$('.chip').forEach(c=>c.onclick=()=>{$$('.chip').forEach(x=>x.setAttribute('aria-pressed',x===c));$('#sNote').textContent=NOTES[c.dataset.s]});
 function tween(el,to){const from=parseInt(el.textContent.replace(/\D/g,''))||to,st=performance.now();const f=n=>{const k=Math.min(1,(n-st)/600),v=Math.round(from+(to-from)*(1-Math.pow(1-k,3)));el.innerHTML='<sup>$</sup>'+v;if(k<1)requestAnimationFrame(f)};RM?el.innerHTML='<sup>$</sup>'+to:requestAnimationFrame(f)}
 
@@ -676,7 +689,7 @@ function tween(el,to){const from=parseInt(el.textContent.replace(/\D/g,''))||to,
 $$('.mod').forEach(m=>{m.onclick=()=>{const o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',!o)};m.onpointermove=e=>{const r=m.getBoundingClientRect();m.style.setProperty('--mx',(e.clientX-r.left)+'px');m.style.setProperty('--my',(e.clientY-r.top)+'px')}});
 
 /* Finder */
-const G={pain:['75-min Medical Massage + Acupuncture','Medical massage loosens what hurts; acupuncture and e-stim help the relief last longer.'],stress:['90-min Relaxation Massage + Acupuncture','Calm the nervous system first, then use acupuncture to help your body stay out of fight-or-flight between visits.'],sleep:['Acupuncture initial visit (90 min)','A full TCM assessment to find what is keeping you up, with a plan built around calming Shen.'],energy:['Acupuncture + fire cupping with moxibustion','Warming moxa and cupping get stagnant qi moving again, a classic approach for low energy.'],glow:['Restorative Massage + gua sha','Gua sha boosts surface circulation for a natural, healthy glow inside and out.'],recover:['90-min Restorative Massage','Unhurried bodywork to rebuild after illness, injury or a hard season, with a follow-up plan.']};
+const G={pain:['75-min Medical Massage + Acupuncture','Medical massage loosens what hurts; acupuncture and e-stim help the relief last longer.'],stress:['90-min Relaxation Massage + Acupuncture','Calm the nervous system first, then use acupuncture to help your body stay out of fight-or-flight between visits.'],sleep:['Acupuncture house call (60–90 min)','A full TCM assessment to find what is keeping you up, with a plan built around calming Shen.'],energy:['Acupuncture + fire cupping with moxibustion','Warming moxa and cupping get stagnant qi moving again, a classic approach for low energy.'],glow:['Restorative Massage + gua sha','Gua sha boosts surface circulation for a natural, healthy glow inside and out.'],recover:['90-min Restorative Massage','Unhurried bodywork to rebuild after illness, injury or a hard season, with a follow-up plan.']};
 $$('.goal').forEach(g=>g.onclick=()=>{$$('.goal').forEach(x=>x.setAttribute('aria-pressed',x===g));const[h,p]=G[g.dataset.g];$('#gH').textContent=h;$('#gP').textContent=p});
 
 /* Breath */
@@ -696,7 +709,7 @@ $$('.reveal').forEach(el=>{const r=el.getBoundingClientRect();if(r.top>innerHeig
 
 /* Booking summary */
 const PHONE=$('#phone').textContent;
-function renderSum(){const brand=document.title,nm=$('#bkName').value.trim();$('#sum').innerHTML=`Hi Jackie${nm?', this is <b>'+nm.replace(/[<>&]/g,'')+'</b>':''}! I'd like to book with ${brand}.\n\n<b>Service:</b> ${$('#bkSvc').value}\n<b>Location:</b> ${$('#bkWhere').value}\n<b>Preferred time:</b> ${$('#bkWhen').value}${/office/i.test($('#bkWhere').value)?'':'\n<b>Travel fee:</b> $20 (mobile visit)'}\n\nWhat openings do you have?`}
+function renderSum(){const brand=document.title,nm=$('#bkName').value.trim();$('#sum').innerHTML=`Hi Jackie${nm?', this is <b>'+nm.replace(/[<>&]/g,'')+'</b>':''}! I'd like to book with ${brand}.\n\n<b>Service:</b> ${$('#bkSvc').value}\n<b>Location:</b> ${$('#bkWhere').value}\n<b>Preferred time:</b> ${$('#bkWhen').value}${/office/i.test($('#bkWhere').value)||/^Acupuncture/.test($('#bkSvc').value)?'':'\n<b>Travel fee:</b> $20 (mobile visit)'}\n\nWhat openings do you have?`}
 ['#bkSvc','#bkWhere','#bkWhen','#bkName'].forEach(s=>$(s).addEventListener('input',renderSum));
 $('#bk').addEventListener('submit',e=>e.preventDefault());
 $('#copy').onclick=()=>{const txt=$('#sum').innerText;const ok=()=>{$('#toast').textContent='Copied. Paste it into a text to Jackie.'};const fb=()=>{const r=document.createRange();r.selectNodeContents($('#sum'));const s=getSelection();s.removeAllRanges();s.addRange(r);$('#toast').textContent='Selected. Copy it with your keyboard or long-press.'};try{navigator.clipboard.writeText(txt).then(ok,fb)}catch(e){fb()}};
